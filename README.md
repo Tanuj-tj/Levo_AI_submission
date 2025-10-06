@@ -169,7 +169,7 @@ This calls `GET /schemas/my-app/latest?service=user-service` to get schema metad
 Run the test suite:
 
 ```bash
-pytest test_main.py -v
+pytest tests/ -v
 ```
 
 Tests use mocking to avoid database dependencies and cover:
@@ -201,7 +201,8 @@ The service follows a clean 3-layer architecture:
 ├── schemas.py                   # Pydantic response models
 ├── utils.py                     # Utility functions
 ├── config.py                    # Configuration settings
-├── test_main.py                 # Unit tests with mocking
+├── tests/
+│   └── test_main.py             # Unit tests with mocking
 ├── requirements.txt             # Dependencies
 ├── ARCHITECTURE.md              # Architecture documentation
 └── README.md                   # This file

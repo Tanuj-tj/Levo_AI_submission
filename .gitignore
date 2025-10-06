@@ -55,7 +55,7 @@ Thumbs.db
 
 # Project specific
 data/schemas/
-test_data/
+tests/test_data/
 *.yaml
 *.yml
 *.json
